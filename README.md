@@ -54,6 +54,6 @@ Time Machine 快照查看）、隐私管理、文件粉碎、Finder 扩展、完
 卸载页新增「隐藏组件」分段。2026-12-19 13:33 真机验证（构建 BUILD_EXIT=0、Git 8456fa2、覆盖安装后启动截图）：显示名 Cleaner，侧边栏底部磁盘容量上方有官网/联系客服链接；卸载页应用程序 42 项、隐藏组件 16 项，Microsoft AutoUpdate 4.86（11.2 MB，系统级，将删 8 项）可见，未实际卸载。
 构建：`bash run.command`（内部执行 `build.command`：编译+测试+Git提交+覆盖安装）。
 
-## 开源协议
+## 源码许可
 
-本项目自研源代码采用 [MIT License](LICENSE) 授权。
+本项目自研源代码采用 [MITNC-1.0](LICENSE) 授权。
